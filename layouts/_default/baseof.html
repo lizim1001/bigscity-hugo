@@ -111,8 +111,43 @@
     <svg class="theme-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.5 14.2A9 9 0 0 1 9.8 3.5a9 9 0 1 0 10.7 10.7Z"/></svg>
     <svg class="theme-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></svg>
   </button>
+  {{ with $s.nav.explore }}
+    <button class="explore-toggle" type="button" data-explore-toggle data-label-zh="{{ .title.zh }}" data-label-en="{{ .title.en }}" aria-label="{{ .title.en }}" aria-haspopup="dialog" aria-controls="explore-dialog" hidden>
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+    </button>
+  {{ end }}
 </header>
 <main id="main" data-page-section="{{ .Section }}" data-body-class="{{ $bodyClass }}" data-title-zh="{{ $fullTitleZh }}" data-title-en="{{ $fullTitleEn }}">{{ block "main" . }}{{ end }}</main>
+{{ with $s.nav.explore }}
+  <dialog class="explore-dialog" id="explore-dialog" aria-labelledby="explore-title">
+    <div class="explore-panel">
+      <div class="explore-heading">
+        <h2 id="explore-title">{{ partial "bi.html" .title }}</h2>
+        <form method="dialog">
+          <button class="explore-close" type="submit" autofocus>
+            <span class="sr-only">{{ partial "bi.html" .close }}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+          </button>
+        </form>
+      </div>
+      {{ $newTab := .new_tab }}
+      <ul class="explore-list">
+        {{ range .items }}
+          <li>
+            <a class="explore-link" href="{{ .path | relURL }}" target="_blank" rel="noopener">
+              <span class="explore-link-copy">
+                <strong>{{ partial "bi.html" .title }}</strong>
+                <span>{{ partial "bi.html" .description }}</span>
+                <span class="sr-only">{{ partial "bi.html" $newTab }}</span>
+              </span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
+          </li>
+        {{ end }}
+      </ul>
+    </div>
+  </dialog>
+{{ end }}
 <button type="button" class="back-to-top" data-back-to-top aria-label="{{ $s.nav.back_to_top.en }}" hidden>
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
 </button>

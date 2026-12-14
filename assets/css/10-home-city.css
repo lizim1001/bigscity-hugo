@@ -36,7 +36,7 @@ html[data-theme="dark"] .gallery.home-page {
   backdrop-filter: none;
 }
 
-.gallery.home-page .site-header :is(.language-toggle, .theme-toggle) {
+.gallery.home-page .site-header :is(.language-toggle, .theme-toggle, .explore-toggle) {
   border-color: var(--glass-border, var(--line));
 }
 

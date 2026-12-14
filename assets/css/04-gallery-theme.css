@@ -36,13 +36,13 @@ html[data-theme="light"] .gallery {
 .gallery ::selection {background:var(--theme-selection);color:var(--ink)}
 .gallery input,.gallery textarea,.gallery select {caret-color:var(--accent);accent-color:var(--accent)}
 .gallery input::placeholder,.gallery textarea::placeholder {color:var(--muted);opacity:1}
-.gallery .theme-toggle {
+.gallery :is(.theme-toggle, .explore-toggle) {
   flex:none; display:inline-flex; align-items:center; justify-content:center; gap:8px;
   min-height:38px; padding:8px 12px; border:1px solid var(--line); border-radius:999px;
   background:transparent; color:var(--ink); font:inherit; font-size:11px;
 }
-.gallery .theme-toggle[hidden] {display:none}
-.gallery .theme-toggle:hover {background:var(--theme-hover)}
+.gallery :is(.theme-toggle, .explore-toggle)[hidden] {display:none}
+.gallery :is(.theme-toggle, .explore-toggle):hover {background:var(--theme-hover)}
 html[data-theme="dark"] .theme-toggle .theme-moon,
 html[data-theme="light"] .theme-toggle .theme-sun {display:none}
 .theme-toggle-labels {display:inline-grid}
@@ -50,7 +50,7 @@ html[data-theme="light"] .theme-toggle .theme-sun {display:none}
 html[data-theme="dark"] .theme-label-dark,
 html[data-theme="light"] .theme-label-light {visibility:hidden}
 .gallery .main-nav {gap:clamp(13px,1.4vw,22px)}
-.gallery .theme-toggle:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+.gallery :is(.theme-toggle, .explore-toggle):focus-visible {outline:2px solid var(--accent);outline-offset:4px}
 
 /* First screen and research chapters. */
 .gallery .starfield-hero {--bg:var(--theme-bg);--ink:var(--theme-ink);--muted:var(--theme-muted);--accent:var(--theme-accent)}
