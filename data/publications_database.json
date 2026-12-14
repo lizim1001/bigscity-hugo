@@ -11440,5 +11440,199 @@
     "venue_en": "ICASSP26",
     "venue_full_en": "In Proceedings of the 51st IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2026.",
     "rank_en": ""
+  },
+  {
+    "id": "paper-db-4ad506edf56d",
+    "title": "Maximum AUC and MRC Estimation",
+    "title_en": "Maximum AUC and MRC Estimation",
+    "title_zh": "最大 AUC 与 MRC 估计",
+    "venue": "JBES26",
+    "venue_en": "JBES26",
+    "venue_zh": "商业与经济统计杂志",
+    "venue_full": "Journal of Business & Economic Statistics (JBES), published online 11 December 2026, pp. 1–12.",
+    "venue_full_en": "Journal of Business & Economic Statistics (JBES), published online 11 December 2026, pp. 1–12.",
+    "venue_full_zh": "商业与经济统计杂志 · 2026 年 12 月 11 日在线发表 · 第 1–12 页",
+    "year": 2026,
+    "doi": "10.1080/07350015.2026.2730503",
+    "rank": "",
+    "rank_en": "",
+    "groups": [
+      {
+        "primary": "人工智能理论",
+        "secondary": [
+          "AI统计检验"
+        ]
+      }
+    ],
+    "tags_raw": "人工智能理论；AI统计检验",
+    "links": {
+      "pdf": [
+        "https://people.ucsc.edu/~jeqli/maxaucvus.pdf"
+      ],
+      "code": [],
+      "posts": []
+    },
+    "aliases": [],
+    "author_entries": [
+      {
+        "name": "Kai Feng",
+        "label": "Kai Feng",
+        "url": "/members/kai-feng/",
+        "member_id": "kai-feng",
+        "member_name": "Kai Feng",
+        "aliases": [
+          "Kai Feng",
+          "Kai-Feng",
+          "Feng Kai",
+          "Feng-Kai"
+        ]
+      },
+      {
+        "name": "Han Hong",
+        "label": "Han Hong",
+        "url": "/publications/?author=Han%20Hong",
+        "aliases": [
+          "Han Hong"
+        ]
+      },
+      {
+        "name": "Jessie Li",
+        "label": "Jessie Li",
+        "url": "/publications/?author=Jessie%20Li",
+        "aliases": [
+          "Jessie Li"
+        ]
+      },
+      {
+        "name": "Ke Tang",
+        "label": "Ke Tang",
+        "url": "/publications/?author=Ke%20Tang",
+        "aliases": [
+          "Ke Tang"
+        ]
+      },
+      {
+        "name": "Jingyuan Wang",
+        "label": "Jingyuan Wang",
+        "url": "/members/jingyuan-wang/",
+        "member_id": "jingyuan-wang",
+        "member_name": "王静远",
+        "aliases": [
+          "王静远",
+          "Jingyuan Wang",
+          "Jingyuan-Wang",
+          "Wang Jingyuan",
+          "Wang-Jingyuan",
+          "王静远老师",
+          "王静远教授",
+          "J. Wang"
+        ]
+      }
+    ],
+    "member_ids": [
+      "kai-feng",
+      "jingyuan-wang"
+    ],
+    "authors": "Kai Feng, Han Hong, Jessie Li, Ke Tang, Jingyuan Wang"
+  },
+  {
+    "member_ids": [
+      "jingyuan-wang"
+    ],
+    "author_entries": [
+      {
+        "name": "Xiaoying Liu",
+        "label": "Xiaoying Liu",
+        "url": "/publications/?author=Xiaoying%20Liu",
+        "aliases": [
+          "Xiaoying Liu"
+        ]
+      },
+      {
+        "name": "Juanjuan Zhao",
+        "label": "Juanjuan Zhao",
+        "url": "/publications/?author=Juanjuan%20Zhao",
+        "aliases": [
+          "Juanjuan Zhao"
+        ]
+      },
+      {
+        "name": "Xitong Gao",
+        "label": "Xitong Gao",
+        "url": "/publications/?author=Xitong%20Gao",
+        "aliases": [
+          "Xitong Gao"
+        ]
+      },
+      {
+        "name": "Kejiang Ye",
+        "label": "Kejiang Ye",
+        "url": "/publications/?author=Kejiang%20Ye",
+        "aliases": [
+          "Kejiang Ye"
+        ]
+      },
+      {
+        "name": "Jingyuan Wang",
+        "label": "Jingyuan Wang",
+        "url": "/members/jingyuan-wang/",
+        "member_id": "jingyuan-wang",
+        "member_name": "王静远",
+        "aliases": [
+          "王静远",
+          "Jingyuan Wang",
+          "Jingyuan-Wang",
+          "Wang Jingyuan",
+          "Wang-Jingyuan",
+          "王静远老师",
+          "王静远教授",
+          "J. Wang"
+        ]
+      },
+      {
+        "name": "Chengzhong Xu",
+        "label": "Chengzhong Xu",
+        "url": "/publications/?author=Chengzhong%20Xu",
+        "aliases": [
+          "Chengzhong Xu"
+        ]
+      }
+    ],
+    "id": "paper-transichain-gen",
+    "title": "TransiChain-Gen: Adaptive and Constraint-Aware Differential Privacy for Public Transit Trajectories",
+    "authors": "Xiaoying Liu, Juanjuan Zhao, Xitong Gao, Kejiang Ye, Jingyuan Wang, Chengzhong Xu",
+    "venue": "TITS26",
+    "venue_full": "IEEE Transactions on Intelligent Transportation Systems (TITS), early access, pp. 1–13, 2026.",
+    "year": 2026,
+    "status": "published",
+    "featured_on_home": true,
+    "doi": "10.1109/TITS.2026.3759537",
+    "groups": [
+      {
+        "primary": "Urban Data-Trajectory",
+        "secondary": [
+          "轨迹生成"
+        ]
+      }
+    ],
+    "links": {
+      "pdf": [
+        "/downloads/papers/paper-transichain-gen.pdf"
+      ],
+      "code": [
+        "https://github.com/lxysilence/TransiChain-Gen"
+      ],
+      "posts": []
+    },
+    "aliases": [],
+    "title_zh": "TransiChain-Gen：面向公共交通轨迹的自适应约束感知差分隐私",
+    "title_en": "TransiChain-Gen: Adaptive and Constraint-Aware Differential Privacy for Public Transit Trajectories",
+    "venue_zh": "智能交通系统汇刊",
+    "venue_full_zh": "IEEE 智能交通系统汇刊 · 2026 年在线优先发表 · 第 1–13 页",
+    "venue_en": "TITS26",
+    "venue_full_en": "IEEE Transactions on Intelligent Transportation Systems (TITS), early access, pp. 1–13, 2026.",
+    "rank": "",
+    "rank_en": "",
+    "tags_raw": "Urban Data-Trajectory；轨迹生成"
   }
 ]
