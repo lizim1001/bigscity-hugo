@@ -240,6 +240,10 @@
       "zh": "个人主页",
       "en": "Personal website"
     },
+    "personal_page": {
+      "zh": "个人主页",
+      "en": "Personal Page"
+    },
     "github": {
       "zh": "代码主页",
       "en": "GitHub"

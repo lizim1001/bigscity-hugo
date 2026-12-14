@@ -36,10 +36,11 @@
       {{ end }}
       <div class="member-links">
         {{ with $p.homepage }}
-          <a class="member-resource member-homepage" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" ($p.homepage_label | default $s.ui.personal_website) }}</a>
+          <a class="member-resource member-homepage{{ if eq $p.homepage_kind "official" }} member-official-page{{ end }}" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" ($p.homepage_label | default $s.ui.personal_website) }}</a>
         {{ else }}
           <button class="member-resource member-homepage" type="button" disabled>{{ partial "bi.html" $s.ui.personal_website }}</button>
         {{ end }}
+        {{ with $p.personal_page }}<a class="member-resource member-personal-page" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.personal_page }}</a>{{ end }}
         {{ with $p.github }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.github }}</a>{{ end }}
         {{ with $p.dblp }}<a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.dblp }}</a>{{ end }}
         {{ with $p.scholar }}<a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.scholar }}</a>{{ end }}
