@@ -36,33 +36,6 @@
       "zh": "收起导航",
       "en": "Close navigation"
     },
-    "explore": {
-      "title": {
-        "zh": "探索更多",
-        "en": "Explore More"
-      },
-      "close": {
-        "zh": "关闭",
-        "en": "Close"
-      },
-      "new_tab": {
-        "zh": "在新标签页打开",
-        "en": "Opens in a new tab"
-      },
-      "items": [
-        {
-          "path": "explore/beihang-walk/",
-          "title": {
-            "zh": "北航校园漫游",
-            "en": "Beihang Campus Walk"
-          },
-          "description": {
-            "zh": "从空中俯瞰，再走进学院路校区。",
-            "en": "See Beihang’s Xueyuan Road Campus from above, then explore it on foot."
-          }
-        }
-      ]
-    },
     "back_to_top": {
       "zh": "返回顶部",
       "en": "Back to top"
