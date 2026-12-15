@@ -6,7 +6,7 @@
   "draft": false,
   "photo": "/photos/jingyuan-wang-portrait.jpg",
   "email_display": "jywang at buaa dot edu dot cn",
-  "homepage": "https://sem.buaa.edu.cn/info/1201/13554.htm",
+  "homepage": "https://scse.buaa.edu.cn/info/1027/3422.htm",
   "homepage_kind": "official",
   "personal_page": "https://bigscity.github.io/jingyuanwang/",
   "dblp": "https://dblp.org/pid/75/5135-1.html",
